@@ -1,6 +1,6 @@
 
 body {
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     background: white;
     margin: 0;
 }
@@ -9,24 +9,26 @@ body {
     max-width: 550px;
     margin: 40px auto;
     padding: 20px;
-    border: 5px solid orange;
+    border: 10px solid orange;
     border-radius: 10px;
     box-sizing: border-box;
 }
 
 h1 {
-    background: darkgreen;
+    background: rgb(27, 67, 10);
     color: white;
     padding: 20px;
     text-align: center;
+    font-family: STENCIL, serif;
 }
 
 input {
     padding: 10px;
+    max-width: 100%;
 }
 
 button {
-    background: darkgreen;
+    background: rgb(27, 67, 10);
     color: white;
     border: none;
     padding: 10px;
@@ -55,6 +57,7 @@ li {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
+    overflow-wrap: anywhere;
 }
 
 #message {
